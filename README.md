@@ -1,7 +1,3 @@
-<h1>Kiteduino</h1>
-
-<img width="840" height="1180" alt="grafik" src="https://github.com/user-attachments/assets/e96766be-1347-4c8b-be7f-98185b37af3b" />
-
 <h2>Begleitmaterial zum Vortrag „PCB-Design: Von der Idee zur Platine“ (Tech & Treats)</h2>
 
 <p>Dieses Repository gehört zum Tech-&-Treats-Vortrag über den Kiteduino, einen Lichtwecker auf Basis eines ESP32-C3. 
