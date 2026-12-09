@@ -8,6 +8,20 @@ the finished board without changing any wiring.
 **Libraries:** Adafruit SSD1306, Adafruit GFX, Adafruit BusIO, Adafruit NeoPixel
 **Serial Monitor:** 115200 baud
 
+## Pin overview
+
+| GPIO    | Function                | Note                         |
+|---------|-------------------------|------------------------------|
+| 3       | LEDs (15 × WS2812B)     | One chain, data in at LED 1  |
+| 4       | Buzzer                  | PWM via the MOSFET           |
+| 6 / 7   | I²C SDA / SCL           | OLED 0x3C, RTC 0x32          |
+| 1 / 5   | Button UP / DOWN        | Pressed = LOW                |
+| 20 / 21 | Rotary encoder A / B    | Pull-ups on the board        |
+| 0       | Light sensor            | analogRead, 0–4095           |
+| 10 / 9  | RTC alarm / BOOT button | GPIO9 is free after boot     |
+
+## Sketches
+
 | #  | Sketch                        | Part                          | Pins            | New idea                                      |
 |----|-------------------------------|-------------------------------|-----------------|-----------------------------------------------|
 | 01 | `01_Buttons`                  | 2 push buttons                | GPIO1, GPIO5    | digitalRead, active LOW, debouncing, edges    |
