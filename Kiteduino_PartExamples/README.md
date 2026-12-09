@@ -10,15 +10,15 @@ the finished board without changing any wiring.
 
 ## Pin overview
 
-| GPIO    | Function                | Note                         |
-|---------|-------------------------|------------------------------|
-| 3       | LEDs (15 × WS2812B)     | One chain, data in at LED 1  |
-| 4       | Buzzer                  | PWM via the MOSFET           |
-| 6 / 7   | I²C SDA / SCL           | OLED 0x3C, RTC 0x32          |
-| 1 / 5   | Button UP / DOWN        | Pressed = LOW                |
-| 20 / 21 | Rotary encoder A / B    | Pull-ups on the board        |
-| 0       | Light sensor            | analogRead, 0–4095           |
-| 10 / 9  | RTC alarm / BOOT button | GPIO9 is free after boot     |
+| GPIO    | Function                |
+|---------|-------------------------|
+| 3       | LEDs (15 × WS2812B)     |
+| 4       | Buzzer                  |
+| 6 / 7   | I²C SDA / SCL           |
+| 1 / 5   | Button UP / DOWN        |
+| 20 / 21 | Rotary encoder A / B    |
+| 0       | Light sensor            |
+| 10      | RTC alarm               |
 
 ## Sketches
 
