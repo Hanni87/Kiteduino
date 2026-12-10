@@ -1,0 +1,5 @@
+Rotation check:
+Q1 (C53550): now 90 deg, pads fit better at 270 deg
+
+Warnings:
+J4: no LCSC part number in bom.csv; skipped
